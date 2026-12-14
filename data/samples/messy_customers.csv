@@ -1,0 +1,33 @@
+customer_id,name,email,age,signup_date,country,lifetime_value,is_active
+1001,Alice Martin,alice.martin@example.com,34,2024-01-15,USA,1200.50,true
+1002,Bob Chen,bob[at]example.com,29,2024-01-18,usa,340.00,false
+1003,Carla Gomez,carla.gomez@example.com,41,2024-01-20,United States,875.25,true
+1004,David Okafor,,38,2024-01-22,USA,410.00,yes
+1005,Emma Wilson,emma.wilson@example.com,thirty-two,2024-01-25, USA ,95.10,true
+1006,Farid Haddad,farid.haddad@example.com,45,15/02/2024,Canada,1550.00,true
+1007,Grace Lee,grace.lee@example.com,N/A,2024-02-03,Canada,620.75,false
+1008,Hiro Tanaka,hiro.tanaka@example.com,52,2024-02-30,Japan,2300.00,true
+1009,Isla Brown,isla.brown@example,27,2024-02-07,UK,180.40,no
+1010,Jamal Reed,jamal.reed@example.com,250,2024-02-10,USA,760.00,true
+1011,Kim Nguyen,kim.nguyen@example.com,31,2024-02-12,Vietnam,null,true
+1012,Liam O'Brien,liam.obrien@example.com,36,2024-02-14,Ireland,"1,200.50",true
+1013,Maya Patel,MAYA.PATEL@EXAMPLE.COM,33,2024-02-16,India,540.00,false
+1014,Noah Smith,noah.smith@example.com,-5,2024-02-18,USA,320.00,true
+1015,Olivia Jones,olivia.jones@example.com,40,not a date,UK,99999.00,true
+1016,Pablo Ruiz,pablo.ruiz@example.com,47,2024-02-22,Spain,890.10,1
+1017,Quinn Taylor,quinn.taylor@example.com,30,2024-02-24,USA,455.55,true
+1017,Quinn Taylor,quinn.taylor@example.com,30,2024-02-24,USA,455.55,true
+1018,Rosa Diaz,rosa.diaz@example.com,39,2024-02-26,Mexico,705.00,false
+1019,Sam Carter, sam.carter@example.com ,44,2024-02-28,USA,1010.00,true
+1020,Tara Singh,tara.singh@example.com,35,2024-03-01,India,615.30,TRUE
+
+1021,Uma Rossi,uma.rossi@example.com,28,2024-03-03,Italy,300.00,true
+1022,Victor Hugo, Jr.,victor.hugo@example.com,50,2024-03-05,France,980.00,false
+1023,Wen Li,wen.li@example.com,37,2024-03-07,China
+1024,Xavier Dubois,xavier.dubois@example.com,42,2024-03-09,France,725.00,true
+1020,Yara Haddad,yara.haddad@example.com,26,2024-03-11,Lebanon,410.90,true
+1026,Zoe Adams,zoe.adams@example.com,NULL,2024-03-13,USA,505.00,false
+1027,Aaron Black,aaron.black@example.com,48,2024-03-15,Canada,870.00,true
+1028,Bella Moore,bella.moore@example.com,32,2024-03-17,USA,-150.00,true
+1029,Caleb King,caleb.king@example.com,29,2024-03-19,Australia,640.00,true
+1030,Diana Prince,diana.prince@example.com,46,2024-03-21,USA,1120.00,true
